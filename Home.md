@@ -16,7 +16,7 @@ You can also type a message without a slash to display an inner monologue messag
 * /tpe - Teleport an entity to another entity - Usage /tpe sourceentity destinationentity (can use "all" for sourceentity)
 * /mName - Displays the murderers full name - Usage /mName
 * /vName - Displayers the victims full name - Usage /vName
-* /passcode - Displays an entities passcode - Usage /passcode entity
+* /passcode - Displays an entity's passcode - Usage /passcode entity
 * /setPasscode - Set your own passcode - Usage /setpasscode passcode
 * /allowedEverywhere - Allows the player everywhere without it counting as trespassing - Usage /allowEverywhere
 * /disableBadEffects - Disables all negative effects - Usage /disableBadEffects
