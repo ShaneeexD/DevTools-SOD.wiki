@@ -18,7 +18,7 @@ You can also type a message without a slash to display an inner monologue messag
 * /vName - Displayers the victims full name - Usage /vName
 * /passcode - Displays an entity's passcode - Usage /passcode entity
 * /setPasscode - Set your own passcode - Usage /setpasscode passcode
-* /allowedEverywhere - Allows the player everywhere without it counting as trespassing - Usage /allowEverywhere
+* /allowEverywhere - Allows the player everywhere without it counting as trespassing - Usage /allowEverywhere
 * /disableBadEffects - Disables all negative effects - Usage /disableBadEffects
 * /god - Toggles godmode, sets health & max health to 99999999, or 100 - Usage /god
 * /noclip - Toggles noclip - Usage /noclip
