@@ -1,9 +1,5 @@
 # Welcome to the DevTools-SOD wiki!
 
-At the moment, there are a select few main features, one being noclip and the other a console.
-
-Noclip is enabled while holding V.
-
 Console can be opened by pressing slash (/), command prefixes are case insensitive.
 
 You can also type a message without a slash to display an inner monologue message.
@@ -24,6 +20,7 @@ You can also type a message without a slash to display an inner monologue messag
 * /setPasscode - Set your own passcode - Usage /setpasscode passcode
 * /allowedEverywhere - Allows the player everywhere without it counting as trespassing - Usage /allowEverywhere
 * /disableBadEffects - Disables all negative effects - Usage /disableBadEffects
-* /god - Type to turn on/off, sets health & max health to 99999999, or 100 - Usage /god
+* /god - Toggles godmode, sets health & max health to 99999999, or 100 - Usage /god
+* /noclip - Toggles noclip - Usage /noclip
 * /resetHealth - Resets your health & max health to default - Usage /resetHealth
 * /giveMoney - Gives you x amount of money - Usage /giveMoney amount
