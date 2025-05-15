@@ -191,7 +191,18 @@ This document provides a comprehensive list of all commands available in the Dev
 ## Export Commands
 
 ### `/output <entity>`
-**Description:** Exports information about the specified entity to a text file.  
+**Description:** Exports information about the specified entity to a text file (Saved in the mods plugin folder).  
 **Usage:** `/output <entity>`  
 **Example:** `/output murderer`  
 **Valid entities:** murderer, victim, poster, purp, stored
+
+## MIS Commands
+
+### `/room`
+**Description:** Shows information about the current room, the name, preset and floor.  
+**Usage:** `/room`  
+
+### `/furni`
+**Description:** Exports preset names of the furniture found within the room you are standing in (Saved in the mods plugin folder).  
+**Usage:** `/furni`  
+
