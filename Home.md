@@ -10,15 +10,15 @@ You can make configs for commands to be executed in game using "/exec (config na
 
 Here is an example of how a config should be formatted:
 
-// DevTools configuration file
-// Format: key = value
+`// DevTools configuration file`
+`// Format: key = value`
 
-God = true
-DisableBadEffects = true
-AllowEverywhere = true
+`God = true`
+`DisableBadEffects = true`
+`AllowEverywhere = true`
 
-// Custom commands to execute
-Command = /noclip
+`// Custom commands to execute`
+`Command = /noclip`
 
 
 
