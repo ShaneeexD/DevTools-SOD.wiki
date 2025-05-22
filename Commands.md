@@ -5,7 +5,7 @@ This document provides a comprehensive list of all commands available in the Dev
 ## General Commands
 
 ### `/help`
-**Description:** Opens the official DevTools wiki in your browser.  
+**Description:** Opens the official DevTools wiki in the steam overlay, browser as fallback.  
 **Usage:** `/help`
 
 ### `/say <message> <duration> <bool>`
@@ -20,6 +20,16 @@ This document provides a comprehensive list of all commands available in the Dev
 ### `/currentNode`
 **Description:** Displays the current node you're standing on.  
 **Usage:** `/currentNode`
+
+### `/time` <speed>
+**Description:** Changes the speed of time using the games built in simulation.  
+**Usage:** `/time <slow/normal/fast/veryfast/simulation>`
+**Example:** `/time fast`
+
+### `/buy` <entity>
+**Description:** Buys the address of the entity's workplace, and allows editing decor.  
+**Usage:** `/buy <mwork/vwork>`
+**Example:** `/buy mwork`
 
 ## Player Commands
 
