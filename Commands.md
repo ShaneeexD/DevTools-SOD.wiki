@@ -8,6 +8,11 @@ This document provides a comprehensive list of all commands available in the Dev
 **Description:** Opens the official DevTools wiki in the steam overlay, browser as fallback.  
 **Usage:** `/help`
 
+### `/exec`
+**Description:** Executes the defined config from the DevTools mod plugin folder.  
+**Usage:** `/exec <configname>`
+**Example:** `/exec devconfig`
+
 ### `/say <message> <duration> <bool>`
 **Description:** Displays a custom message on screen.  
 **Usage:** `/say <message text> <duration in seconds> <true/false>`  
